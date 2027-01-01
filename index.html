@@ -318,15 +318,15 @@ photos.forEach((url,i)=>{
   const box=document.createElement("div");
   box.className="photoBox";
 
-  const img=document.createElement("img");
-  img.src=validLink(url)?url:makeCuteImage(i);
-  img.alt="Memory "+(i+1);
+  const cover=document.createElement("div");
+  cover.className="photoCover";
+  cover.textContent=covers[i];
 
   const btn=document.createElement("button");
   btn.textContent="Tap to Open ♡";
-  btn.onclick=()=>openModal(img.src);
+  btn.onclick=()=>openModal(url);
 
-  box.appendChild(img);
+  box.appendChild(cover);
   box.appendChild(btn);
   grid.appendChild(box);
 });
