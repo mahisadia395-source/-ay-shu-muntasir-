@@ -93,6 +93,21 @@ header p{margin-top:10px}
 .loveTitle{text-align:center;margin:30px 0}
 .loveTitle h1{font-size:32px;color:#d36d9d}
 .loveTitle p{margin-top:9px}
+.lovePhoto{
+  position:relative;
+  width:100%;
+  margin:20px 0;
+}
+
+.loveSticker{
+  position:absolute;
+  top:50%;
+  left:50%;
+  transform:translate(-50%,-50%);
+  font-size:55px;
+  z-index:2;
+  pointer-events:none;
+}
 
 .loveImage{
   width:100%;height:220px;
@@ -216,7 +231,10 @@ header p{margin-top:10px}
     <p>With love, Your Ayshu 🎀</p>
   </div>
 
+  <div class="lovePhoto">
   <img class="loveImage" id="loveImg1" alt="Cute memory">
+  <span class="loveSticker">🧸</span>
+</div>
 
   <div class="letter">
     <h2>My Dearest Muntasir, 💌</h2>
@@ -232,7 +250,10 @@ header p{margin-top:10px}
     "You're my favorite person, my sweetest thought, and my little piece of happiness." ♡
   </div>
 
+  <div class="lovePhoto">
   <img class="loveImage" id="loveImg2" alt="Sweet memory">
+  <span class="loveSticker">🎀</span>
+</div>
 
   <div class="letter">
     <h2>A Little Thing I Want You To Know 🌷</h2>
@@ -248,8 +269,10 @@ header p{margin-top:10px}
     "I hope we never run out of reasons to smile together." 🎀
   </div>
 
+  <div class="lovePhoto">
   <img class="loveImage" id="loveImg3" alt="Love memory">
-
+  <span class="loveSticker">🧸</span>
+</div>
   <div class="letter">
     <h2>One More Thing, My Love ♡</h2>
 
@@ -298,9 +321,9 @@ const photos = [
 
 // ADD 3 CUTE DUDU BUBU / COUPLE IMAGE LINKS
 const cutePhotos = [
-  "YOUR_CUTE_IMAGE_1_LINK",
-  "YOUR_CUTE_IMAGE_2_LINK",
-  "YOUR_CUTE_IMAGE_3_LINK"
+  "https://raw.githubusercontent.com/mahisadia395-source/-ay-shu-muntasir-/main/IMG-20270101-WA0070.jpg",
+  "https://raw.githubusercontent.com/mahisadia395-source/-ay-shu-muntasir-/main/IMG-20270101-WA0056.jpg",
+  "https://raw.githubusercontent.com/mahisadia395-source/-ay-shu-muntasir-/main/IMG-20270101-WA0029.jpg"
 ];
 
 function makeCuteImage(n){
